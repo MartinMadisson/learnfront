@@ -17,7 +17,7 @@ let todoItems = computed(() => sortedItems.value.filter(item => !item.isDone));
 </script>
 
 <template>
-    <div class="container mt-3">
+   
         <div class="field has-addons">
             <div class="control is-expanded">
                 <input @keydown.enter="add" v-model="newItem" class="input" type="text" placeholder="New item" aria-label="New item">
@@ -40,7 +40,7 @@ let todoItems = computed(() => sortedItems.value.filter(item => !item.isDone));
         <ItemList :items="sortedItems" title="All Items"></ItemList>
         <ItemList :items="doneItems" title="Done Items"></ItemList>
         <ItemList :items="todoItems" title="Todo Items"></ItemList>
-    </div>
+    
 </template>
 
 <style>

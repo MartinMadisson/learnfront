@@ -6,6 +6,8 @@ import RouterTabs from './components/RouterTabs.vue';
 <template>
     <RouterTabs></RouterTabs>
     <Suspense>
-        <RouterView/>
+        <div class="container content mt-3">
+            <RouterView/>
+        </div>
     </Suspense>
 </template>
